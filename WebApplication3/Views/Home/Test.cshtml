@@ -1,0 +1,31 @@
+﻿
+@{
+    ViewBag.Message = "Hi From Ahmed !";
+    ViewBag.Mode = "D";
+}
+<div style="color:blue">
+    @if (ViewBag.Mode == "L")
+    {
+        <h2>
+            @ViewBag.Message
+        </h2>
+    }
+    else
+    {
+        <h2>
+            Hi Dumb !
+        </h2>
+    }
+    @for(int i = 0; i < 5; i++)
+    {
+        <br />
+        <br />
+        <ul>
+            <li>@ViewBag.Students[i].Id</li>
+            <li>@ViewBag.Students[i].Name</li>
+            <li>@ViewBag.Students[i].Age</li>
+        </ul>
+    }
+
+
+</div>
